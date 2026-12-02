@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "NadiScan",
+  "short_name": "NadiScan",
+  "description": "Every phone is a health checkpoint. 60-second voice-first health screening.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#0F6E6E",
+  "background_color": "#FBF9F4",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

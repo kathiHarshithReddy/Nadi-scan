@@ -1,0 +1,6 @@
+{
+  "name": "NadiScan",
+  "description": "Every phone is a health checkpoint. A 60-second voice-first health screening tool using only the phone camera and voice.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
